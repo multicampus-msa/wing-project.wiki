@@ -1,7 +1,4 @@
-### 회의록
-<detail>
-- 회의록링크1
-- 회의록링크2
-- 링크3
-- 링크4
-</detail>
+
+<details><summary>회의록</summary>
+- [2020-04-18](https://github.com/multicampus-msa/wing-project/wiki/2020.04.18-%EB%A9%98%ED%86%A0%EB%A7%81-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+</details>
